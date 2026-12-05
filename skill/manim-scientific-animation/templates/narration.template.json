@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "voice": "pt-br-storyteller-1",
+  "language": "pt-BR",
+  "base_style": "calm, measured science documentary narration",
+  "out_dir": "audio/narration",
+  "timeline_out": "audio/narration/durations.json",
+  "segments": [
+    {"id": "s01", "scene": 1, "pause_before": 1.2, "hold_after": 0.8,
+     "delivery": "gentle, intriguing opening; slight emphasis on 'conversa'",
+     "text": "Frase de abertura que apresenta o conceito essencial."},
+    {"id": "s02", "scene": 1, "pause_before": 0.5, "hold_after": 1.5,
+     "delivery": "explanatory, steady; let the last clause land",
+     "text": "Primeiro mecanismo, em uma ideia por frase."}
+  ]
+}
