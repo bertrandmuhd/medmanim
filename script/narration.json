@@ -1,0 +1,238 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "voice": "pt-br-storyteller-1",
+  "language": "pt-BR",
+  "base_style": "calm, measured science documentary narration",
+  "out_dir": "audio/narration",
+  "timeline_out": "audio/narration/durations.json",
+  "segments": [
+    {
+      "id": "s01",
+      "scene": 1,
+      "pause_before": 1.2,
+      "hold_after": 0.8,
+      "delivery": "gentle, intriguing opening",
+      "text": "Cada pensamento, cada movimento, nasce de uma conversa entre neurônios.",
+      "take": 1795131121
+    },
+    {
+      "id": "s02",
+      "scene": 1,
+      "pause_before": 0.6,
+      "hold_after": 1.0,
+      "delivery": null,
+      "text": "Quando um neurônio dispara, o potencial de ação percorre o axônio, saltando de um nódulo de Ranvier ao seguinte."
+    },
+    {
+      "id": "s03",
+      "scene": 1,
+      "pause_before": 0.5,
+      "hold_after": 3.2,
+      "delivery": null,
+      "text": "Vamos segui-lo até o terminal pré-sináptico.",
+      "take": 1795131126
+    },
+    {
+      "id": "s04",
+      "scene": 2,
+      "pause_before": 0.5,
+      "hold_after": 0.8,
+      "delivery": null,
+      "text": "Em repouso, o interior do terminal é negativo: cerca de menos setenta milivolts."
+    },
+    {
+      "id": "s05",
+      "scene": 2,
+      "pause_before": 0.4,
+      "hold_after": 1.6,
+      "delivery": "slight emphasis on the reversal",
+      "text": "A chegada do potencial de ação inverte essa polaridade por um instante."
+    },
+    {
+      "id": "s06",
+      "scene": 2,
+      "pause_before": 0.4,
+      "hold_after": 1.4,
+      "delivery": null,
+      "text": "Quem percebe essa mudança são os canais de cálcio dependentes de voltagem, agrupados na zona ativa.",
+      "take": 1795131129
+    },
+    {
+      "id": "s07",
+      "scene": 3,
+      "pause_before": 0.4,
+      "hold_after": 0.8,
+      "delivery": null,
+      "text": "Seus sensores de voltagem se deslocam, e o poro se abre."
+    },
+    {
+      "id": "s08",
+      "scene": 3,
+      "pause_before": 0.3,
+      "hold_after": 1.0,
+      "delivery": null,
+      "text": "O cálcio, muito mais concentrado fora da célula, entra a favor do gradiente."
+    },
+    {
+      "id": "s09",
+      "scene": 3,
+      "pause_before": 0.3,
+      "hold_after": 1.6,
+      "delivery": null,
+      "text": "Formam-se pequenas nuvens de cálcio, ao lado das vesículas."
+    },
+    {
+      "id": "s10",
+      "scene": 4,
+      "pause_before": 0.5,
+      "hold_after": 0.8,
+      "delivery": null,
+      "text": "Cada vesícula guarda milhares de moléculas de glutamato. Algumas já estão ancoradas à membrana pelas proteínas SNARE."
+    },
+    {
+      "id": "s11",
+      "scene": 4,
+      "pause_before": 0.4,
+      "hold_after": 1.2,
+      "delivery": null,
+      "text": "O cálcio se liga à sinaptotagmina, o complexo SNARE se fecha como um zíper, e as membranas se fundem."
+    },
+    {
+      "id": "s12",
+      "scene": 4,
+      "pause_before": 0.4,
+      "hold_after": 1.4,
+      "delivery": "a quiet sense of wonder at the speed",
+      "text": "O glutamato é liberado na fenda. Tudo isso em menos de um milissegundo."
+    },
+    {
+      "id": "s13",
+      "scene": 5,
+      "pause_before": 0.5,
+      "hold_after": 0.5,
+      "delivery": null,
+      "text": "A fenda mede apenas algumas dezenas de nanômetros."
+    },
+    {
+      "id": "s14",
+      "scene": 5,
+      "pause_before": 0.3,
+      "hold_after": 1.6,
+      "delivery": null,
+      "text": "O glutamato a atravessa por difusão, em movimento aleatório, e em microssegundos alcança o outro lado."
+    },
+    {
+      "id": "s15",
+      "scene": 6,
+      "pause_before": 0.5,
+      "hold_after": 0.8,
+      "delivery": null,
+      "text": "Ali estão os receptores AMPA, canais iônicos ativados pelo glutamato."
+    },
+    {
+      "id": "s16",
+      "scene": 6,
+      "pause_before": 0.3,
+      "hold_after": 1.2,
+      "delivery": null,
+      "text": "A ligação muda a forma do receptor, e o canal se abre."
+    },
+    {
+      "id": "s17",
+      "scene": 6,
+      "pause_before": 0.4,
+      "hold_after": 1.6,
+      "delivery": null,
+      "text": "Entra sódio, sai um pouco de potássio. O saldo é uma corrente para dentro, que despolariza a membrana."
+    },
+    {
+      "id": "s18",
+      "scene": 7,
+      "pause_before": 0.6,
+      "hold_after": 0.6,
+      "delivery": null,
+      "text": "Essa despolarização é o potencial pós-sináptico excitatório, o PPSE.",
+      "take": 1795131133
+    },
+    {
+      "id": "s19",
+      "scene": 7,
+      "pause_before": 0.3,
+      "hold_after": 1.4,
+      "delivery": null,
+      "text": "Ele sobe rapidamente e decai em poucos milissegundos."
+    },
+    {
+      "id": "s20",
+      "scene": 7,
+      "pause_before": 0.4,
+      "hold_after": 2.0,
+      "delivery": null,
+      "text": "É uma resposta graduada: mais glutamato, mais receptores abertos, maior a amplitude."
+    },
+    {
+      "id": "s21",
+      "scene": 7,
+      "pause_before": 0.5,
+      "hold_after": 2.6,
+      "delivery": "contrast between the first and second sentence",
+      "text": "Sozinho, um PPSE raramente atinge o limiar. Mas vários, somados, podem fazer o neurônio disparar."
+    },
+    {
+      "id": "s22",
+      "scene": 8,
+      "pause_before": 0.6,
+      "hold_after": 0.5,
+      "delivery": null,
+      "text": "Para que a próxima mensagem seja nítida, o sinal precisa terminar."
+    },
+    {
+      "id": "s23",
+      "scene": 8,
+      "pause_before": 0.4,
+      "hold_after": 1.6,
+      "delivery": null,
+      "text": "O glutamato se dispersa e é capturado por transportadores, sobretudo nos astrócitos."
+    },
+    {
+      "id": "s24",
+      "scene": 8,
+      "pause_before": 0.4,
+      "hold_after": 1.8,
+      "delivery": null,
+      "text": "Os receptores se fecham, e a sinapse volta ao repouso."
+    },
+    {
+      "id": "s25",
+      "scene": 9,
+      "pause_before": 0.6,
+      "hold_after": 0.5,
+      "delivery": null,
+      "text": "Vejamos tudo em sequência."
+    },
+    {
+      "id": "s26",
+      "scene": 9,
+      "pause_before": 0.3,
+      "hold_after": 0.8,
+      "delivery": null,
+      "text": "O potencial de ação despolariza o terminal. O cálcio entra. As vesículas se fundem."
+    },
+    {
+      "id": "s27",
+      "scene": 9,
+      "pause_before": 0.4,
+      "hold_after": 1.2,
+      "delivery": null,
+      "text": "O glutamato atravessa a fenda, ativa os receptores AMPA, e surge o PPSE."
+    },
+    {
+      "id": "s28",
+      "scene": 9,
+      "pause_before": 0.6,
+      "hold_after": 3.5,
+      "delivery": "concluding, warm, a little slower",
+      "text": "Um sinal elétrico, convertido em químico, e de novo em elétrico, em cerca de um milissegundo."
+    }
+  ]
+}
