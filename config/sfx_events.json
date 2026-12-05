@@ -1,0 +1,197 @@
+[
+ {
+  "t": 1.7,
+  "name": "swell",
+  "gain_db": -4,
+  "dur": 5.0,
+  "f0": 55
+ },
+ {
+  "t": 8.867,
+  "name": "pulse",
+  "gain_db": -2
+ },
+ {
+  "t": 10.083,
+  "name": "tick",
+  "gain_db": -10.5
+ },
+ {
+  "t": 11.317,
+  "name": "tick",
+  "gain_db": -11.0
+ },
+ {
+  "t": 12.55,
+  "name": "tick",
+  "gain_db": -11.5
+ },
+ {
+  "t": 13.783,
+  "name": "tick",
+  "gain_db": -12.0
+ },
+ {
+  "t": 15.017,
+  "name": "tick",
+  "gain_db": -12.5
+ },
+ {
+  "t": 16.25,
+  "name": "tick",
+  "gain_db": -13.0
+ },
+ {
+  "t": 17.483,
+  "name": "tick",
+  "gain_db": -13.5
+ },
+ {
+  "t": 18.8,
+  "name": "whoosh",
+  "gain_db": -3,
+  "dur": 5.250000000000001
+ },
+ {
+  "t": 34.3,
+  "name": "swell",
+  "gain_db": -3,
+  "dur": 3.5,
+  "f0": 70
+ },
+ {
+  "t": 54.189,
+  "name": "click",
+  "gain_db": -6,
+  "pitch": 1.0
+ },
+ {
+  "t": 54.741,
+  "name": "click",
+  "gain_db": -6,
+  "pitch": 1.08
+ },
+ {
+  "t": 55.293,
+  "name": "click",
+  "gain_db": -6,
+  "pitch": 1.16
+ },
+ {
+  "t": 65.133,
+  "name": "shimmer",
+  "gain_db": -12,
+  "dur": 2.4
+ },
+ {
+  "t": 86.633,
+  "name": "zip",
+  "gain_db": -8,
+  "dur": 1.4
+ },
+ {
+  "t": 90.1,
+  "name": "bloop",
+  "gain_db": -4
+ },
+ {
+  "t": 100.933,
+  "name": "whoosh",
+  "gain_db": -12,
+  "dur": 1.6
+ },
+ {
+  "t": 125.715,
+  "name": "click",
+  "gain_db": -7,
+  "pitch": 0.85
+ },
+ {
+  "t": 126.299,
+  "name": "click",
+  "gain_db": -7,
+  "pitch": 0.9
+ },
+ {
+  "t": 126.884,
+  "name": "click",
+  "gain_db": -7,
+  "pitch": 0.95
+ },
+ {
+  "t": 127.468,
+  "name": "click",
+  "gain_db": -7,
+  "pitch": 1.0
+ },
+ {
+  "t": 134.233,
+  "name": "swell",
+  "gain_db": -5,
+  "dur": 4.0,
+  "f0": 82
+ },
+ {
+  "t": 140.367,
+  "name": "whoosh",
+  "gain_db": -10,
+  "dur": 2.0
+ },
+ {
+  "t": 175.533,
+  "name": "spark",
+  "gain_db": -6
+ },
+ {
+  "t": 178.733,
+  "name": "whoosh",
+  "gain_db": -12,
+  "dur": 2.0
+ },
+ {
+  "t": 189.633,
+  "name": "click",
+  "gain_db": -13,
+  "pitch": 0.7
+ },
+ {
+  "t": 190.533,
+  "name": "click",
+  "gain_db": -13,
+  "pitch": 0.7
+ },
+ {
+  "t": 191.433,
+  "name": "click",
+  "gain_db": -13,
+  "pitch": 0.7
+ },
+ {
+  "t": 192.333,
+  "name": "click",
+  "gain_db": -13,
+  "pitch": 0.7
+ },
+ {
+  "t": 193.233,
+  "name": "click",
+  "gain_db": -13,
+  "pitch": 0.7
+ },
+ {
+  "t": 201.167,
+  "name": "whoosh",
+  "gain_db": -6,
+  "dur": 2.6
+ },
+ {
+  "t": 210.4,
+  "name": "bloop",
+  "gain_db": -8
+ },
+ {
+  "t": 222.033,
+  "name": "chime",
+  "gain_db": -8
+ }
+]
