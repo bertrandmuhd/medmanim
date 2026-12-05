@@ -2,14 +2,14 @@
 
 **PT-BR** · [English below](#english)
 
-Animações científicas e médicas feitas com [Manim Community](https://www.manim.community/) (Cairo, CPU) para educação médica — base técnica da **Medflix Originals**, uma série de vídeos curtos de estudo para medicina. Criado por um estudante de medicina, com o **Grok / Grok Bot** escrevendo e revisando o código.
+Animações científicas e médicas feitas com [Manim Community](https://www.manim.community/) (Cairo, CPU) para educação médica: vídeos curtos de estudo. Criado por um estudante de medicina, com o **Grok / Grok Bot** escrevendo e revisando o código.
 
 ## O que tem aqui
 
 | pasta | conteúdo |
 |---|---|
 | `scenes/` | cena de exemplo completa: *transmissão sináptica glutamatérgica* (`scenes/synapse_glutamate/`) + utilitários (`scenes/lib/`: timing guiado por narração, geometria, partículas) |
-| `series/medflix_lib/` | biblioteca de renderização por frame (`Canvas`, `Shot`, `render`): luz como material (glow/rim), câmera com spline, rótulos anti-colisão, ECG/PA, partículas, coração/vasos orgânicos, tipografia por altura-x. Veja o README interno |
+| `series/medanim_lib/` | biblioteca de renderização por frame (`Canvas`, `Shot`, `render`): luz como material (glow/rim), câmera com spline, rótulos anti-colisão, ECG/PA, partículas, coração/vasos orgânicos, tipografia por altura-x. Veja o README interno |
 | `skill/manim-scientific-animation/` | guia + scripts + exemplos para produzir animações científicas narradas (storyboard → timeline → render → mix → QA) |
 | `tools/` | scripts de render por segmentos, mix de áudio, contact sheets, TTS (Gemini), revisão de narração |
 | `config/`, `script/`, `storyboard/`, `reports/` | linha do tempo, roteiro, direção de arte e relatórios de teste do exemplo |
@@ -34,7 +34,7 @@ SCENES=1,2,3 STOP_AFTER=3 manim -ql scenes/synapse_glutamate/synapse.py Synaptic
 manim -qh --fps 30 scenes/synapse_glutamate/synapse.py SynapticTransmission
 ```
 
-A cena usa as durações de narração de `config/timeline.json`; o áudio não está incluído (a narração original foi gerada por TTS com `GEMINI_API_KEY` lida do ambiente — nenhuma chave fica no repositório). `series/medflix_lib` pode ser usada sozinha: `sys.path.insert(0, "series/medflix_lib")` e `from medflix_lib import Shot, render, COL`. Os módulos `narration.synth/srt` precisam de scripts auxiliares externos (variável `MEDFLIX_TOOLS`).
+A cena usa as durações de narração de `config/timeline.json`; o áudio não está incluído (a narração original foi gerada por TTS com `GEMINI_API_KEY` lida do ambiente — nenhuma chave fica no repositório). `series/medanim_lib` pode ser usada sozinha: `sys.path.insert(0, "series/medanim_lib")` e `from medanim_lib import Shot, render, COL`. Os módulos `narration.synth/srt` precisam de scripts auxiliares externos (variável `MEDANIM_TOOLS`).
 
 ## Aviso
 
@@ -46,12 +46,12 @@ Licença: MIT.
 
 ## English
 
-Scientific / medical animations built with [Manim Community](https://www.manim.community/) (Cairo, CPU-only) for medical education — the technical foundation of **Medflix Originals**, a series of short study videos for medical students. Created by a medical student, with **Grok / Grok Bot** writing and reviewing the code.
+Scientific / medical animations built with [Manim Community](https://www.manim.community/) (Cairo, CPU-only) for medical education: short study videos. Created by a medical student, with **Grok / Grok Bot** writing and reviewing the code.
 
 ### Contents
 
 - `scenes/` — full example scene (*glutamatergic synaptic transmission*) + helpers (`scenes/lib/`: narration-driven timing, geometry, particles)
-- `series/medflix_lib/` — per-frame rendering library (`Canvas`, `Shot`, `render`): light-as-material glow/rim, spline camera paths, collision-free labels, ECG/ABP traces, particles, organic heart/vessels, x-height typography
+- `series/medanim_lib/` — per-frame rendering library (`Canvas`, `Shot`, `render`): light-as-material glow/rim, spline camera paths, collision-free labels, ECG/ABP traces, particles, organic heart/vessels, x-height typography
 - `skill/manim-scientific-animation/` — guide, scripts and examples for narrated scientific animation (storyboard → timeline → render → mix → QA)
 - `tools/` — segment renderer, audio mix, contact sheets, Gemini TTS, narration review
 - `config/`, `script/`, `storyboard/`, `reports/` — timeline, script, art direction and test reports of the example
@@ -73,7 +73,7 @@ SCENES=1,2,3 STOP_AFTER=3 manim -ql scenes/synapse_glutamate/synapse.py Synaptic
 manim -qh --fps 30 scenes/synapse_glutamate/synapse.py SynapticTransmission                       # final 1080p30
 ```
 
-The scene reads narration timings from `config/timeline.json`; audio is not included (original narration used TTS with `GEMINI_API_KEY` read from the environment — no keys are stored here). `series/medflix_lib` works standalone. `narration.synth/srt` need external helper scripts (`MEDFLIX_TOOLS`).
+The scene reads narration timings from `config/timeline.json`; audio is not included (original narration used TTS with `GEMINI_API_KEY` read from the environment — no keys are stored here). `series/medanim_lib` works standalone. `narration.synth/srt` need external helper scripts (`MEDANIM_TOOLS`).
 
 ### Disclaimer
 
