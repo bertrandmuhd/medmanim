@@ -1,0 +1,5 @@
+{"fps": 30, "total": 12.0,
+ "scenes": [{"scene": 1, "start": 0.0, "end": 12.0, "dur": 12.0}],
+ "segments": [
+  {"id": "s01", "scene": 1, "start": 0.8, "dur": 3.4, "end": 4.2, "hold_end": 5.0, "text": "Em repouso, o canal está fechado."},
+  {"id": "s02", "scene": 1, "start": 5.4, "dur": 3.6, "end": 9.0, "hold_end": 12.0, "text": "Quando a membrana despolariza, o canal se abre."}]}
